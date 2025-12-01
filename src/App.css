@@ -1,0 +1,13 @@
+button{
+  margin-left:100px;
+  margin-top: 10px;
+}
+img{
+  text-align: center;
+  padding: 20px 20px;
+  
+}
+.container {
+  display: flex; 
+  
+}
